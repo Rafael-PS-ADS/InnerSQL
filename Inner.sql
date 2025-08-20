@@ -62,7 +62,7 @@ SELECT * FROM professores p RIGHT JOIN enderecos e
 ON p.cod_endereco = e.cod_endereco;
 SELECT * FROM professores p LEFT JOIN enderecos e
     ON p.cod_endereco = e.cod_endereco;
-*******************************************************
+
 SELECT COUNT(*) FROM enderecos;
 SELECT * FROM enderecos
 ORDER BY cod_endereco;
@@ -71,4 +71,5 @@ ORDER BY cod_endereco DESC;
 SELECT * FROM enderecos
 ORDER BY bairro;
 SELECT estado, COUNT(*) FROM enderecos
+
 GROUP BY estado;
